@@ -515,7 +515,23 @@
       "cover": "https://covers.openlibrary.org/b/id/8798315-L.jpg",
       "link": "https://openlibrary.org/works/OL2950903W/Contact?edition=key:/books/OL27333701M",
       "date_added": "2026-04-08 / 2026-07-29",
-      "status": "to read"
+      "status": "finished",
+      "progress": {
+        "date_started": "2026-11-07",
+        "date_finished": "2026-11-29"
+      },
+      "rating": 4.1,
+      "quotes": [
+        "The universe is a pretty big place. If it's just us, seems like an awful waste of space.",
+        "There are huge advertising budgets only when there's no difference between the products. If the products really were different, people would buy the one that's better. Advertising teaches people not to trust their judgment. Advertising teaches people to be stupid. [194]",
+        "Predictions of surprising events always prove more accurate if not set down on paper beforehand. [219]",
+        "Black holes collect problems faster than they collect matter. [299]"
+      ],
+      "review": [
+        "\"The universe is a pretty big place. If it's just us, seems like an awful waste of space.\"",
+        "Humanity receives a signal from deep space—and now it's our problem. The scientists who detect it have to prove it's real, while getting a divided world to work together instead of treating the discovery as a competition. That felt like a sharp reflection of human nature: even faced with the possibility that we're not alone, we still find ways to work against one another.",
+        "I loved the book's exploration of radio astronomy and how much there is to uncover by listening for signals from space. It's fascinating that we can detect faint radio signals that have traveled across space for years and learn from what they carry. I did wish the story spent more time on the science; the religious themes sometimes slowed it down. Still, Contact sent me down a fascinating radio-astronomy rabbit hole."
+      ]
     },
     {
       "id": "neuromancer",
@@ -913,7 +929,8 @@
         "ready-player-one",
         "rendezvous-with-rama",
         "the-stranger",
-        "automate-this"
+        "automate-this",
+        "contact"
       ]
     },
     {
@@ -940,10 +957,10 @@
   ],
   "insights": {
     "favoriteQuote": {
-        "quote": "I sat by the panoramic window, looking at the ocean. There was nothing to do now that the report, which had taken five days to compile, was only a pattern of waves in space. It would be month before a similar pattern would leave Earth to create its own line of disturbance in the gravitational field of the galaxy towards the twin suns of Solaris.",
-        "authors": ["Stanisław Lem"],
-        "title": "Solaris",
-        "id": "solaris"
+        "quote": "The universe is a pretty big place. If it's just us, seems like an awful waste of space.",
+        "authors": ["Carl Sagan"],
+        "title": "Contact",
+        "id": "contact"
     }
   }
 }
