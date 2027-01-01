@@ -778,6 +778,21 @@
       ]
     },
     {
+      "id": "the-rust-programming-language",
+      "isbn": "9781593278281",
+      "title": "The Rust Programming Language",
+      "authors": ["Steve Klabnik", "Carol Nichols"],
+      "year": 2018,
+      "language": "en",
+      "pages": 485,
+      "genre": "non-fiction",
+      "tags": ["programming", "computer science", "technology"],
+      "cover": "https://covers.openlibrary.org/b/id/8508621-L.jpg",
+      "link": "https://openlibrary.org/works/OL19080231W/The_Rust_Programming_Language?edition=key:/books/OL26740375M",
+      "date_added": "2026-12-04",
+      "status": "to read"
+    },
+    {
       "id": "count-zero",
       "isbn": "9780441013678",
       "title": "Count Zero",
