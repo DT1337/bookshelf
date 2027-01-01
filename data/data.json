@@ -808,6 +808,21 @@
       "status": "to read"
     },
     {
+      "id": "the-naked-sun",
+      "isbn": "9798217093465",
+      "title": "The Naked Sun",
+      "subtitle": "The Robot Series #3",
+      "authors": ["Isaac Asimov"],
+      "year": 1957,
+      "language": "en",
+      "pages": 239,
+      "genre": "science-fiction",
+      "tags": ["robotics", "artifical intelligence"],
+      "link": "https://openlibrary.org/books/OL60887850M/Naked_Sun",
+      "date_added": "2026-12-25",
+      "status": "to read"
+    },
+    {
       "id": "count-zero",
       "isbn": "9780441013678",
       "title": "Count Zero",
@@ -905,18 +920,6 @@
       "genre": "science-fiction",
       "tags": ["space", "humor"],
       "status": "wishlisted"
-    },
-    {
-      "id": "the-naked-sun",
-      "isbn": "9798217093465",
-      "title": "The Naked Sun",
-      "subtitle": "The Robot Series #3",
-      "authors": ["Isaac Asimov"],
-      "genre": "science-fiction",
-      "tags": ["robotics", "artifical intelligence"],
-      "link": "https://openlibrary.org/books/OL60887850M/Naked_Sun",
-      "status": "wishlisted",
-      "rank": 2
     },
     {
       "id": "the-robots-of-dawn",
