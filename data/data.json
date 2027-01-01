@@ -823,6 +823,21 @@
       "status": "to read"
     },
     {
+      "id": "the-robots-of-dawn",
+      "isbn": "9798217093472",
+      "title": "The Robots of Dawn",
+      "subtitle": "The Robot Series #4",
+      "authors": ["Isaac Asimov"],
+      "year": 1983,
+      "language": "en",
+      "pages": 462,
+      "genre": "science-fiction",
+      "tags": ["robotics", "artifical intelligence"],
+      "link": "https://openlibrary.org/books/OL60892905M/Robots_of_Dawn",
+      "date_added": "2026-12-25",
+      "status": "to read"
+    },
+    {
       "id": "count-zero",
       "isbn": "9780441013678",
       "title": "Count Zero",
@@ -920,18 +935,6 @@
       "genre": "science-fiction",
       "tags": ["space", "humor"],
       "status": "wishlisted"
-    },
-    {
-      "id": "the-robots-of-dawn",
-      "isbn": "9798217093472",
-      "title": "The Robots of Dawn",
-      "subtitle": "The Robot Series #4",
-      "authors": ["Isaac Asimov"],
-      "genre": "science-fiction",
-      "tags": ["robotics", "artifical intelligence"],
-      "link": "https://openlibrary.org/books/OL60892905M/Robots_of_Dawn",
-      "status": "wishlisted",
-      "rank": 3
     }
   ],
   "collections": [
