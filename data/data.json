@@ -793,6 +793,21 @@
       "status": "to read"
     },
     {
+      "id": "the-caves-of-steel",
+      "isbn": "9798217093458",
+      "title": "The Caves of Steel",
+      "subtitle": "The Robot Series #2",
+      "authors": ["Isaac Asimov"],
+      "year": 1954,
+      "language": "en",
+      "pages": 243,
+      "genre": "science-fiction",
+      "tags": ["robotics", "artifical intelligence"],
+      "link": "https://openlibrary.org/books/OL60900702M/Caves_of_Steel",
+      "date_added": "2026-12-24",
+      "status": "to read"
+    },
+    {
       "id": "count-zero",
       "isbn": "9780441013678",
       "title": "Count Zero",
@@ -890,18 +905,6 @@
       "genre": "science-fiction",
       "tags": ["space", "humor"],
       "status": "wishlisted"
-    },
-    {
-      "id": "the-caves-of-steel",
-      "isbn": "9798217093458",
-      "title": "The Caves of Steel",
-      "subtitle": "The Robot Series #2",
-      "authors": ["Isaac Asimov"],
-      "genre": "science-fiction",
-      "tags": ["robotics", "artifical intelligence"],
-      "link": "https://openlibrary.org/books/OL60900702M/Caves_of_Steel",
-      "status": "wishlisted",
-      "rank": 1
     },
     {
       "id": "the-naked-sun",
